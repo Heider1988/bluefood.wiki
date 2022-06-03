@@ -1,3 +1,10 @@
+<p align="center">
+
+<img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
+ <br>
+<img src="http://img.shields.io/static/v1?label=STATUS&message=PROJETO%20CONCLUIDO&color=GREEN&style=for-the-badge" width="300" height="80"/>
+</p>
+
 ### Tópicos 
 
 - [Descrição do projeto](#descrição-do-projeto)
@@ -6,7 +13,7 @@
 
 - [Aplicação](#aplicação)
 
-- [Ferramentas utilizadas](#ferramentas-utilizadas)
+- [Ferramentas e tecnolgoias utilizadas](#ferramentas-e-tecnolgoias-utilizadas)
 
 - [Acesso ao projeto](#acesso-ao-projeto)
 
@@ -47,15 +54,19 @@ Sistema onde Restaurantes e Clientes conseguem efetuar seus devidos cadastros pa
 
 ###
 
-## Ferramentas utilizadas
+## Ferramentas e tecnolgoias utilizadas
 
-<div align="center">
-
-![](https://raw.githubusercontent.com/Heider1988/arquivos_imagens/main/ferramantas-utilizidas-bluefood.png?token=GHSAT0AAAAAABVERTCOUL7SPTGC6W2U72UYYUY3X2Q)
-
-</div>
+- ``Java 11 como linguagem de programação no back-end``
+- ``Spring Boot como Framework na construção da aplicação``
+- ``Html, CSS, JS e Thymeleaf na parte do front-end``
+- ``Eclipse como IDE``
+- ``Postman para web service``
+- ``MySQL, PostgreSQL e H2 Database Engine como banco de dados``
+- ``JUnit e Mockito para os testes``
+- ``AWS e Heroku para executar o deploy da aplicação``
 
 ###
+
 
 ## Acesso ao projeto
 
@@ -72,10 +83,20 @@ Para compilar o projeto em sua máquina local:
 :heavy_check_mark: `Etapa 3:` Agora basta importar o projeto e alterar o login e senha de banco de dados que está no arquivo application-dev.properties.
 
 ## Desenvolvedores
-<p>
-<img src="https://avatars.githubusercontent.com/u/33627744?v=4" width=115>
-<br>
- *Heider Oliveira  
-</p>
-
-
+<div id="badges">
+ :heavy_check_mark: Heider Oliveira 
+ <br>
+  <img src="https://avatars.githubusercontent.com/u/33627744?v=4" width=130>
+ <br>
+  <a target="_blank" href="https://www.linkedin.com/in/heider1988/">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/ width="130">
+  </a>
+ <br>
+  <a target="_blank" href="https://www.instagram.com/heider.oliveira/">
+  <img src="https://img.shields.io/badge/Instagram-blue?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/ width="130">
+  </a>
+ <br>
+  <a target="_blank" href="https://twitter.com/heideroliver">
+    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/ width="130">
+  </a>
+</div>
